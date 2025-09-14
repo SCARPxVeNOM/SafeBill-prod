@@ -210,12 +210,7 @@ The app supports multiple Indian languages:
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 📞 Support
 
-For support and questions:
-- Email: support@safebill.in
-- Website: https://safebill.in
-- Consumer Helpline: 1800-11-4000
 
 ## 🙏 Acknowledgments
 
